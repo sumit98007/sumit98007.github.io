@@ -1,0 +1,36 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Sumit Sharma’s portfolio for systems analysis and web development",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite",
+    "check": "biome check .",
+    "format": "biome format --write .",
+    "test": "node --test",
+    "predeploy": "npm run check && npm test && npm run build",
+    "deploy": "gh-pages -d dist --nojekyll"
+  },
+  "author": "Sumit Sharma",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "gh-pages": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "homepage": "https://sumit98007.github.io/"
+}
